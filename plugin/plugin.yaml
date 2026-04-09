@@ -1,0 +1,7 @@
+name: hermes-patterns
+version: 1.0.0
+description: >
+  Six production-grade agent patterns for Hermes:
+  memory-recall, adversarial-verify, session-memory,
+  coordinator-orchestration, proactive-autonomous, cron-scheduler.
+author: hermes-community
